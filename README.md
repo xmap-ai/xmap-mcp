@@ -9,12 +9,12 @@ demographics, footfall and road traffic.<br>
 </p>
 
 xMap's MCP server lets Claude, ChatGPT, Cursor, VS Code / Copilot and any other MCP client answer questions
-about places and areas from xMap's data instead of guessing or searching the web:
+about places and areas from xMap's data:
 
 - *"Find cafes within 500 m of Times Square."*
 - *"How many Starbucks are there in Austin, and where?"*
 - *"Who owns this lot in Travis County, Texas, and what is it assessed at?"*
-- *"What is the population and median income around this site?"*
+- *"What is the population by age group around this site?"*
 - *"How busy is the area around Shibuya station on weekends?"*
 
 It is a hosted, remote server (Streamable HTTP). There is nothing to install or run, so this repository holds
@@ -102,7 +102,7 @@ All tools are read-only.
 | `search_property_listings` | Properties for sale or rent |
 | `list_property_changes` | New owners, sales and value changes in an area |
 | `get_parcel_history` | A parcel's change history |
-| `get_demographics` | Population, income and more for an area |
+| `get_demographics` | Population by age and gender for an area |
 | `get_footfall` | How busy an area is: footfall per day, busiest hours and days |
 | `get_origin_destination_trips` | Where visitors to an area come from |
 | `get_road_traffic` | Road traffic around a place |
@@ -114,7 +114,8 @@ Coverage differs by dataset and country. For footfall and traffic, ask the agent
 ## Pricing and limits
 
 Each tool call counts against your xMap plan, exactly like the same call to the
-[xMap REST API](https://platform.xmap.ai). The free Developer plan includes 1,000 credits, no card needed; see [pricing](https://xmap.ai/pricing).
+[xMap REST API](https://platform.xmap.ai). The free plan includes 50 calls per product every 30 days, and paid plans start at $99/month; see
+[pricing](https://platform.xmap.ai/pricing).
 When a quota runs out, the tool says which product and when it resets.
 
 ## Privacy and security
