@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" width="80" alt="xMap logo"></p>
+<p align="center"><img src="assets/icon.svg" width="96" alt="xMap logo"></p>
 
 <h1 align="center">xMap MCP server</h1>
 
